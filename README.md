@@ -1,5 +1,5 @@
-# refined-rpcanet
+# Refined-RPCANet
 
-## Network Architecture
+## Network Architecture of One Stage
 
 ![Network Architecture](./one_stage.png)
