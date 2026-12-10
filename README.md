@@ -2,4 +2,4 @@
 
 ## Network Architecture
 
-![Network Architecture](./dual_stage.pdf)
+![Network Architecture](./one_stage.png)
